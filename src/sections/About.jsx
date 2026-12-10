@@ -4,20 +4,15 @@ function About() {
       <h2 className="section-title">About Me</h2>
 
       <p className="about-text">
-        I am an AI/ML Engineer and Full-Stack Developer with hands-on 
-experience building production-grade GenAI applications, LLM 
-pipelines, and computer vision systems. Currently working as an 
-AI/LLM Analyst at Innodata, contributing to LLM training, prompt 
-evaluation, and data quality for real-world AI systems.
+        I am an AI/ML Engineer with hands-on experience in LLM workflows, Generative AI, data operations, and full-stack AI application development. My professional experience spans data annotation, prompt engineering, LLM evaluation, and data quality, alongside building intelligent applications that address real-world challenges.
       </p>
 
       <p className="about-text">
-        I specialize in building end-to-end AI-powered applications — from 
-Video RAG systems that query CCTV footage using natural language, 
-to real-time PPE detection using YOLOv8, to intelligent BI agents 
-powered by LLMs. My stack includes Python, FastAPI, RAG pipelines, 
-ChromaDB, Groq API, OpenCV, and cloud deployments on Render and 
-HuggingFace Spaces.
+        Currently working as an AI/LLM Analyst at Innodata, I contribute to AI-focused workflows involving LLM training, prompt optimization, and data quality. Beyond my professional experience, I have developed projects such as Parivahan Setu, an AI-powered RAG application for intelligent information retrieval; Monday BI Agent, an LLM-powered business intelligence assistant integrating Monday.com data with AI-driven insights; and WriteAI, a full-stack generative AI platform.
+      </p>
+
+      <p className="about-text">
+        My technical interests include Python, Generative AI, LLMs, RAG architectures, Agentic AI, Vector Databases, FastAPI, and AI-driven automation. I am passionate about engineering practical AI solutions, solving complex problems, and continuously exploring emerging technologies to build intelligent, scalable applications.
       </p>
     </section>
   );

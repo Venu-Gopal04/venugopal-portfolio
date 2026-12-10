@@ -7,73 +7,68 @@ function Projects() {
 
         {/* Featured Project */}
         <div className="project-card featured">
-          <h3>Full-Stack Task Management App</h3>
+          <h3>Parivahan Setu - GenAI RTO Services Assistant</h3>
           <p className="project-desc">
-            A microservices-based task management platform that integrates a React.js,
-            frontend with a Python analytics engine to track daily workflows and visualize
-            real-time user productivity scores.
+            An AI-powered RAG-based virtual assistant designed to help Odisha citizens navigate complex RTO procedures by retrieving information from official government documents and providing accurate, contextual, step-by-step guidance through natural language conversations.
           </p>
 
           <p className="project-tech">
-            Tech Stack: React, Context API, CSS3, Node.js(Core API), Python, Express.js
+            Tech Stack: Python, FastAPI, Streamlit, Sentence Transformers, ChromaDB, Sarvam AI API, RAG
           </p>
 
           <ul>
-            <li>React frontend manages daily tasks.</li>
-            <li>Python backend analyzez productivity</li>
-            <li>Microservices architecture ensures scalable performance.</li>
+            <li>RAG pipeline retrieves relevant information from official government documents using semantic search</li>
+            <li>ChromaDB and Sentence Transformers enable efficient vector-based document retrieval.</li>
+            <li>Sarvam AI generates contextual, source-grounded responses for driving licences, vehicle registration, required documents, and RTO procedures.</li>
           </ul>
 
           <div className="project-links">
-            <a href="https://leadmasters-assessment.vercel.app/login" target="_blank">Live Demo</a>
-            <a href="https://github.com/Venu-Gopal04/leadmasters-assessment" target="_blank">GitHub</a>
+            <a href="https://github.com/Venu-Gopal04/parivahan-setu" target="_blank">GitHub</a>
           </div>
         </div>
 
         {/* Project 2 */}
         <div className="project-card">
-          <h3>LLM Resume Analyzer</h3>
+          <h3>TripCraft - AI Travel Itinerary Generator</h3>
           <p className="project-desc">
-            A Large Language Model based system to evaluate resumes
-            and generate detailed feedback for candidates.
+            An AI-powered full-stack web app that turns uploaded flight tickets, hotel bookings, and travel documents into structured, shareable day-by-day itineraries, so travelers don't have to plan manually.
           </p>
 
           <p className="project-tech">
-            Tech Stack: Python, FastAPI, OpenAI API
+            Tech Stack: React, Node.js, Express.js, MongoDB, JWT, Groq API (Llama 4 Scout, Llama 3.3 70B), Cloudinary
           </p>
 
           <ul>
-            <li>AI-based resume feedback</li>
-            <li>Skill gap identification</li>
-            <li>Scalable backend APIs</li>
+            <li>Vision AI reads PDFs and images to extract flight numbers, airports, dates, layovers, and hotel details with high accuracy.</li>
+            <li>Llama 3.3 70B turns the extracted data into a structured itinerary, stored in MongoDB with per-user history behind JWT authentication.</li>
+            <li>Every itinerary gets a unique public share link that anyone can open without logging in, plus drag-and-drop uploads and a cinematic glassmorphism UI.</li>
           </ul>
 
           <div className="project-links">
-            <a href="https://llm-resume-analyzer.onrender.com/" target="_blank">Live Demo</a>
-            <a href="https://github.com/Venu-Gopal04/llm-resume-analyzer" target="_blank">GitHub</a>
+            <a href="https://tripcraft-nu.vercel.app" target="_blank">Live Demo</a>
+            <a href="https://github.com/Venu-Gopal04/tripcraft" target="_blank">GitHub</a>
           </div>
         </div>
 
         {/* Project 3 */}
         <div className="project-card">
-          <h3>RAG Agentic AI Chatbot</h3>
+          <h3>Project Health Reporting Agent - Automated RAG Status & Executive Reporting</h3>
           <p className="project-desc">
-            An intelligent chatbot using Retrieval-Augmented Generation
-            to answer queries from custom data sources.
+            An AI-assisted reporting agent that reads messy project-plan Excel files, decides each project's Red/Amber/Green health, and explains the reasoning in plain English. It generates weekly status reports and a monthly executive deck, so PMs don't have to compile them by hand.
           </p>
 
           <p className="project-tech">
-            Tech Stack: Python, LangChain, Vector DB
+            Tech Stack: Python, Pandas, OpenPyXL, Pydantic, python-pptx, Streamlit, Pytest
           </p>
 
           <ul>
-            <li>Context-aware responses</li>
-            <li>Document-based querying</li>
-            <li>Agentic workflow design</li>
+            <li>Schema-tolerant Excel reader handles different column layouts, duplicate columns, and missing data, applying defaults and reporting a confidence score instead of crashing.</li>
+            <li>Explainable 5-factor scoring engine (schedule variance, completion gap, critical path/float, blockers, milestone delay) gives every RAG status a written rationale with task-level evidence.</li>
+            <li>Auto-generates weekly Markdown reports per project and a 7-slide executive PowerPoint comparing projects, flagging systemic risks and cases where the plan data disagrees with the PM's reported health.</li>
           </ul>
 
           <div className="project-links">
-            <a href="https://github.com/Venu-Gopal04/rag-agentic-ai-chatbot" target="_blank">GitHub</a>
+            <a href="https://github.com/Venu-Gopal04/zycus-project-health-agent" target="_blank">GitHub</a>
           </div>
         </div>
         <div className="project-card">

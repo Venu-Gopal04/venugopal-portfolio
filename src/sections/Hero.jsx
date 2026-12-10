@@ -7,11 +7,12 @@ function Hero() {
         <h1 className="hero-name">Venugopal Ganji</h1>
 
         <h2 className="hero-role">
-          Full-Stack Developer & Web Developer
+          AI/ML Engineer
         </h2>
 
         <p className="hero-tagline">
-          Building Modern, Scalable Web Experiences with Clean Code & Futuristic Design
+          Designing and Engineering Intelligent Systems That Solve Real-World Problems.
+  Specializing in Generative AI, LLMs, Agentic Workflows & Scalable AI Applications.
         </p>
 
         <div className="hero-buttons">

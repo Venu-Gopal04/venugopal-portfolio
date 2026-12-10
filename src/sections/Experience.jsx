@@ -5,9 +5,9 @@ function Experience() {
 
       {/* Current Experience */}
       <div className="experience-card">
-        <h3>AI / LLM Analyst</h3>
+        <h3>AI / LLM - Analyst</h3>
         <span className="experience-company">Innodata Inc Pvt Ltd</span>
-        <span className="experience-duration">Current</span>
+        <span className="experience-duration">Dec 2025 - July 2026</span>
 
         <ul>
           <li>Worked on Large Language Model (LLM) evaluation and analysis</li>
